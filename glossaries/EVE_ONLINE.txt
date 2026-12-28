@@ -1,0 +1,33 @@
+# Used on top of glossary.txt for any video whose folder or file name contains EVE_ONLINE.
+# Make one like this for each game, named after its folder (for example Monster_Hunter.txt).
+Caldari State
+Gallente
+Minmatar
+Amarr
+Matari
+Astero
+item hangar
+corvette
+capsuleer
+ISK
+PLEX Vault
+warp drive
+stargate
+drone bay
+Civilian Miner
+tritanium
+capacitor
+afterburner
+Omega
+Interstellar Credits
+# heard => what it should be
+Calgary State => Caldari State
+Childary => Caldari
+Galente => Gallente
+Amar => Amarr
+Pamar => Amarr
+Mitari => Matari
+Balan Fares => Balin Ferrus
+Ms. Calatrix => Ms. Calytrix
+Mr. Pelton => Mr. Peltonnen
+wrecked ram ale => Wrecked Dramiel

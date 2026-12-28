@@ -1,0 +1,23 @@
+# Names and words the transcriber should know how to spell. One per line.
+# Keep it under about 60 words in total with the game's list: the model only reads a short prompt.
+#
+# To fix something it always mishears, write:  what it heard => what you said
+# Use a whole phrase if the wrong word is also a real one ("miners" can be real in a Bitcoin video).
+Alcom
+Melvi
+Warudo
+Livyatan
+EVE Online
+Monster Hunter Wilds
+Battle Cats
+SentiScope
+ServeLLM
+Claude
+achha
+matlab
+haan
+Bitcoin
+Canva
+minnows
+hey minors => Hey minnows
+hey miners => Hey minnows

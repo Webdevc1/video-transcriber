@@ -1,0 +1,9 @@
+.venv/
+.tools/
+models/
+output/
+__pycache__/
+last_error.txt
+setup_log.txt
+voice.npz
+node_modules/

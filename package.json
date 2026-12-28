@@ -1,0 +1,9 @@
+{
+  "name": "video-transcriber",
+  "version": "0.4.0",
+  "description": "Drop in a video, get subtitles, a transcript, chapters and a summary",
+  "main": "app/main.js",
+  "private": true,
+  "scripts": { "start": "electron ." },
+  "devDependencies": { "electron": "45.8.2" }
+}

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'">
+<title>Video Transcriber</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside id="side">
+  <button class="main" id="add">Add videos</button>
+  <nav id="list" aria-label="Your videos"></nav>
+  <details id="settings">
+    <summary>Settings</summary>
+    <label><input type="checkbox" data-key="look_at_screen"> Look at the screen</label>
+    <label><input type="checkbox" data-key="second_listener"> Double-check the words</label>
+    <label><input type="checkbox" data-key="tell_voices_apart"> Tell voices apart</label>
+    <label><input type="checkbox" data-key="voices_in_subtitles"> Mark game voices in subtitles</label>
+    <label><input type="checkbox" data-key="keep_stumbles"> Keep every "uh" and repeat</label>
+  </details>
+</aside>
+
+<main id="stage">
+  <div id="note" role="status" hidden><span></span><button class="plain" id="noteX">Close</button></div>
+
+  <section id="empty" hidden>
+    <h1>Drop a video here</h1>
+    <p>You get subtitles, a transcript, YouTube chapters and a summary. Everything stays on this PC.</p>
+    <button class="main big" id="browse">Pick a video</button>
+    <p class="hint">The first one to add is a raw OBS recording with your mic on its own track. It learns your voice from that.</p>
+  </section>
+
+  <section id="setup" hidden>
+    <h1>One-time setup</h1>
+    <p>The speech tools aren't installed yet. It's a download of several GB, once.</p>
+    <button class="main big" id="setupGo">Start setup</button>
+    <p class="hint">A black window opens and shows the progress. When it says it's finished, close it and come back here.</p>
+  </section>
+
+  <section id="work" hidden>
+    <h1 id="workName"></h1>
+    <ol id="steps"></ol>
+    <ul id="log"></ul>
+    <button id="stop">Stop</button>
+  </section>
+
+  <section id="result" hidden>
+    <header>
+      <h1 id="name"></h1>
+      <div id="tools">
+        <button class="main" id="copyChapters">Copy chapters</button>
+        <button id="copySummary">Copy summary</button>
+        <button id="files">Show files</button>
+        <button id="again">Run again</button>
+      </div>
+    </header>
+    <div id="strip">
+      <canvas id="map" tabindex="0" role="slider" aria-label="Position in the video" aria-valuemin="0"></canvas>
+      <div id="tip" hidden></div>
+    </div>
+    <div id="columns">
+      <div id="left">
+        <p id="summary"></p>
+        <ol id="chapters"></ol>
+        <div id="misheard" hidden><h2>Did it mishear these?</h2><p class="hint">They sounded like a name that was on the screen. Fix the ones that are wrong.</p><ul></ul></div>
+      </div>
+      <article id="transcript" tabindex="0" aria-label="Transcript"></article>
+    </div>
+  </section>
+</main>
+<div id="drop" hidden><p>Drop to add</p></div>
+<script src="app.js"></script>
+</body>
+</html>

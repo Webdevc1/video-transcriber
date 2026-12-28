@@ -1,0 +1,5 @@
+# What the summary writer should know about you and your videos. Edit it freely.
+The creator is Alcom, a VTuber: a 3D character shown on screen.
+He changes his character's expression with hotkeys, so "happy face" or "angry face" means his own character, not something in the game.
+In gaming videos he is playing the game for the first time, and he often reads the text on screen out loud. Text he reads out is not his advice to viewers.
+Finished videos also contain the game's own voices, such as the ship's computer and agents. Lines that give orders, explain the game's story or teach how to play are usually the game talking, not him.

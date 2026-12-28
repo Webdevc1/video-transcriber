@@ -1,0 +1,15 @@
+{
+  "model": "large-v3",
+  "language": "en",
+  "batch_size": 8,
+  "compute_type": "int8_float16",
+  "audio_track": "auto",
+  "summary_model": "auto",
+  "subtitle_stumbles": "remove",
+  "second_listener": true,
+  "tell_voices_apart": true,
+  "voices_in_subtitles": false,
+  "look_at_screen": true,
+  "vision_model": "qwen3.5:4b",
+  "most_frames": 60
+}
